@@ -1,0 +1,6 @@
+venv/
+**/build/
+notes.txt
+**/sdkconfig
+**/sdkconfig.old
+**/managed_components/
